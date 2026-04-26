@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品 - 我的个人网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="works.html">作品</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="contact.html">联系我</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="works-container container clearfix">
+        <div class="column">
+            <h2 class="work-title">3D建模</h2>
+            <div class="image-box">
+                <img src="images/2.jpg" alt="3D建模">
+            </div>
+        </div>
+        <div class="column">
+            <h2 class="work-title">平面设计</h2>
+            <div class="image-box">
+                <img src="images/3.jpg" alt="平面设计">
+            </div>
+        </div>
+        <div class="column">
+            <h2 class="work-title">文创设计</h2>
+            <div class="image-box">
+                <img src="images/14.jpg" alt="文创设计1">
+                <img src="images/13.jpg" alt="文创设计2">
+            </div>
+        </div>
+    </main>
+
+    <div class="gallery-container container">
+        <div class="section-intro-text">
+            用建模搭建想象的世界&nbsp;&nbsp;用设计传递东方的诗意&nbsp;&nbsp;用文创把创意带进生活的角落<br>
+            每一种形式&nbsp;&nbsp;都是对美的不同回应
+        </div>
+        <div class="title-with-side-text">
+            <div class="side-text">
+                以镜头为笔 以日常为卷<br>
+                记录路过的风景 也收藏身边的温度<br>
+                一帧一影 皆是生活本身的样子
+            </div>
+            <h2 class="gallery-title">摄影作品</h2>
+        </div>
+        
+        <div class="gallery-row-3 clearfix">
+            <div class="gallery-item item-33">
+                <img src="images/4.jpg" alt="摄影1">
+            </div>
+            <div class="gallery-item item-33">
+                <img src="images/5.jpg" alt="摄影2">
+            </div>
+            <div class="gallery-item item-33">
+                <img src="images/6.jpg" alt="摄影3">
+            </div>
+        </div>
+
+        <div class="gallery-row-4 clearfix">
+            <div class="gallery-item item-25">
+                <img src="images/7.png" alt="摄影4">
+            </div>
+            <div class="gallery-item item-25">
+                <img src="images/8.png" alt="摄影5">
+            </div>
+            <div class="gallery-item item-25">
+                <img src="images/9.jpg" alt="摄影6">
+            </div>
+            <div class="gallery-item item-25">
+                <img src="images/10.jpg" alt="摄影7">
+            </div>
+        </div>
+
+        <!-- <div class="gallery-row-1 clearfix">
+            <div class="gallery-item item-100">
+                <img src="images/11.jpg" alt="摄影8">
+            </div>
+        </div> -->
+    </div>
+    <!-- 图片预览弹窗 -->
+    <div id="imageModal" class="modal">
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script>
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        const images = document.querySelectorAll('.image-box img, .gallery-item img');
+
+        images.forEach(img => {
+            img.style.cursor = 'zoom-in';
+            img.onclick = function() {
+                modal.style.display = "flex";
+                modalImg.src = this.src;
+            }
+        });
+
+        modal.onclick = function(e) {
+            if (e.target !== modalImg) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

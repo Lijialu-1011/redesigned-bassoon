@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "STXingkai", "华文行楷", "STKaiti", "华文楷体", cursive, serif;
+    line-height: 1.2;
+}
+
+.navbar {
+    background-color: #444444;
+    padding: 0;
+    width: 100%;
+    height: 8vh;
+}
+
+.navbar::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    list-style: none;
+    float: left;
+    position: relative;
+    left: 50%;
+    height: 100%;
+}
+
+.nav-links li {
+    float: left;
+    position: relative;
+    right: 50%;
+    margin: 0 1vw;
+    height: 100%;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 4vh;
+    font-weight: normal;
+    display: block;
+    line-height: 8vh;
+}
+
+.content {
+    height: 92vh;
+    padding-top: 15vh;
+    text-align: center;
+    width: 100%;
+}
+
+.avatar-container {
+    width: 30vh;
+    height: 30vh;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.welcome-text {
+    margin-top: 5vh;
+    font-size: 8vh;
+    color: #111111;
+    font-weight: normal;
+    letter-spacing: 5px;
+}
+
+.home-subtitle {
+    margin-top: 3vh;
+    font-size: 3.5vh;
+    color: #999999;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.profile-container {
+    min-height: 92vh;
+    padding-top: 12vh;
+    position: relative;
+    padding-left: 5%;
+}
+
+.profile-title {
+    font-size: 8vh;
+    margin-bottom: 4vh;
+}
+
+.work-title, .gallery-title, .profile-title, .info-box h2, .contact-title {
+    position: relative;
+    padding-left: 20px;
+    display: inline-block;
+    text-align: left;
+}
+
+.work-title::before, .gallery-title::before, .profile-title::before, .info-box h2::before, .contact-title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10%;
+    height: 80%;
+    width: 6px;
+    background-color: #00CC99;
+    border-radius: 4px;
+}
+
+
+.profile-left {
+    float: left;
+    width: 55%;
+    padding: 0 2%;
+}
+
+.info-box {
+    background-color: #f0f0f0;
+    padding: 3vh;
+    border-radius: 5px;
+    height: auto;
+}
+
+.info-box h2 {
+    font-size: 5vh;
+    margin-bottom: 2vh;
+    font-weight: normal;
+}
+
+.info-content p {
+    font-size: 4vh;
+    margin-bottom: 1.5vh;
+    color: #333;
+}
+
+.profile-right {
+    float: right;
+    width: 40%;
+    padding-right: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.profile-image-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.profile-image-wrapper::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 85%;
+    height: 85%;
+    border-top: 8px solid #00CC99;
+    border-left: 8px solid #00CC99;
+    z-index: -1;
+}
+
+.profile-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+.gallery-container {
+    min-height: 92vh;
+    padding-top: 1vh;
+    padding-bottom: 5vh;
+    text-align: center;
+}
+
+.gallery-title {
+    font-size: 5vh;
+    margin-bottom: 0; /* 在组合容器中取消底部边距 */
+    font-weight: normal;
+}
+
+.title-with-side-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5vh;
+}
+
+.side-text {
+    text-align: right;
+    color: #999999;
+    font-size: 2.2vh;
+    line-height: 1.5;
+    margin-right: 25px;
+    font-family: inherit;
+}
+
+.section-intro-text {
+    color: #999999;
+    font-size: 2.6vh;
+    margin: 4vh 0;
+    line-height: 1.8;
+}
+
+.gallery-row-1, .gallery-row-3, .gallery-row-4 {
+    margin-bottom: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery-item {
+    padding: 0.5vh;
+}
+
+.item-33 {
+    width: 33.33%;
+}
+
+.item-25 {
+    width: 25%;
+}
+
+.item-100 {
+    width: 100%;
+}
+
+.gallery-item img {
+    max-width: 100%;
+    max-height: 50vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.item-100 img {
+    max-height: 80vh;
+}
+
+.works-container {
+    padding-top: 5vh;
+    margin-bottom: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1;
+    min-width: 300px;
+    padding: 0 2%;
+    text-align: center;
+    margin-bottom: 3vh;
+}
+
+.work-title {
+    font-size: 6vh;
+    color: #111111;
+    font-weight: normal;
+    margin-bottom: 3vh;
+}
+
+.image-box {
+    height: auto;
+}
+
+.image-box img {
+    max-width: 100%;
+    max-height: 40vh;
+    width: auto;
+    height: auto;
+    display: block;
+    margin: 0 auto 2vh auto;
+    object-fit: contain;
+}
+
+.contact-container {
+    min-height: 92vh;
+    padding-top: 18vh;
+    padding-left: 5%;
+}
+
+.contact-title {
+    font-size: 8vh;
+    margin-bottom: 8vh;
+    font-weight: normal;
+}
+
+.contact-info {
+    font-size: 5vh;
+}
+
+.contact-row {
+    margin-bottom: 5vh;
+}
+
+.contact-row .label {
+    display: inline-block;
+    width: 15vh;
+    margin-right: 8vh;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* 图片预览弹窗 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    cursor: default;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+
